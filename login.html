@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form</title>
+
+    <style>
+        body{
+            background:lightgray;
+            font-family:Arial;
+        }
+
+        div{
+            width:350px;
+            background:white;
+            margin:auto;
+            margin-top:150px;
+            padding:30px;
+            text-align:center;
+        }
+
+        h1{
+            font-weight:normal;
+        }
+
+        input{
+            width:90%;
+            padding:12px;
+            margin-top:15px;
+            border:2px solid black;
+            font-size:16px;
+            outline:none;
+        }
+
+        input[type="text"]:valid{
+            border-color:green;
+        }
+
+        input[type="text"]:invalid{
+            border-color:red;
+        }
+        input[type="email"]:valid{
+            border-color:green;
+        }
+input:invalid{
+    border-color:red;
+}
+
+        button{
+            width:98%;
+            padding:12px;
+            margin-top:20px;
+            background:skyblue;
+            color:white;
+            border:none;
+            font-size:18px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div>
+
+        <h1>Login</h1>
+
+        <form>
+            <input type="text" placeholder="Enter Name" pattern="[A-Za-z ]+" required>
+            <input type="email"
+                   placeholder="Enter Email" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" title="Enter valid email" required>
+            <button>LOGIN</button>
+
+        </form>
+    </div>
+</body>
+</html>
